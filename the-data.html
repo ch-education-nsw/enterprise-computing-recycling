@@ -1,0 +1,287 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Data - Recycling Education</title>
+    <link href="https://fonts.googleapis.com/css2?family=Quicksand:wght@400;600;700&display=swap" rel="stylesheet">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Quicksand', sans-serif;
+            background: white;
+            color: #333;
+            line-height: 1.7;
+            padding-top: 60px;
+        }
+
+        main {
+            max-width: 1000px;
+            margin: 0 auto;
+            padding: 3rem 2rem;
+        }
+
+        header {
+            text-align: center;
+            margin-bottom: 3rem;
+        }
+
+        header h1 {
+            font-size: 3rem;
+            margin-bottom: 0.5rem;
+            color: #52a84c;
+            font-weight: 700;
+        }
+
+        header p {
+            font-size: 1.1rem;
+            color: #666;
+        }
+
+        section {
+            margin-bottom: 3rem;
+        }
+
+        section h2 {
+            font-size: 2rem;
+            margin-bottom: 1.5rem;
+            margin-top: 2rem;
+            color: #52a84c;
+            font-weight: 700;
+            position: relative;
+            padding-bottom: 1rem;
+        }
+
+        section h2:after {
+            content: '';
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            width: 60px;
+            height: 3px;
+            background: #52a84c;
+            border-radius: 1px;
+        }
+
+        section h3 {
+            font-size: 1.4rem;
+            margin-top: 1.5rem;
+            margin-bottom: 0.8rem;
+            color: #2d5016;
+            font-weight: 600;
+        }
+
+        section p {
+            margin-bottom: 1rem;
+            color: #444;
+            font-size: 1.05rem;
+        }
+
+        .stat-box {
+            background: white;
+            border: 2px solid #e0e8e0;
+            padding: 2rem;
+            margin: 1.5rem 0;
+            text-align: center;
+            border-radius: 8px;
+            transition: all 0.2s ease;
+        }
+
+        .stat-box:hover {
+            border-color: #52a84c;
+        }
+
+        .stat-box .number {
+            font-size: 2.5rem;
+            font-weight: 700;
+            color: #52a84c;
+        }
+
+        .stat-box .label {
+            font-size: 1rem;
+            color: #666;
+            margin-top: 0.5rem;
+            font-weight: 500;
+        }
+
+        .stat-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 2rem;
+            margin: 2.5rem 0;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 2rem 0;
+            border-radius: 8px;
+            overflow: hidden;
+        }
+
+        table th, table td {
+            border: 1px solid #e0e8e0;
+            padding: 1.2rem;
+            text-align: left;
+        }
+
+        table th {
+            background: linear-gradient(135deg, #52a84c 0%, #6bc760 100%);
+            color: white;
+            font-weight: 700;
+        }
+
+        table tr:hover {
+            background-color: #f0f9f7;
+        }
+
+        .info-box {
+            background: white;
+            border-left: 4px solid #52a84c;
+            border: 2px solid #e0e8e0;
+            border-left: 4px solid #52a84c;
+            padding: 1.5rem;
+            margin: 2rem 0;
+            border-radius: 8px;
+        }
+
+        .info-box h4 {
+            margin-bottom: 0.8rem;
+            color: #52a84c;
+            font-size: 1.2rem;
+            font-weight: 700;
+        }
+
+        .btn {
+            display: inline-block;
+            padding: 1rem 2.5rem;
+            background: linear-gradient(135deg, #52a84c 0%, #6bc760 100%);
+            color: white;
+            text-decoration: none;
+            border: none;
+            cursor: pointer;
+            transition: all 0.2s ease;
+            font-size: 1.05rem;
+            font-family: 'Quicksand', sans-serif;
+            font-weight: 600;
+            border-radius: 8px;
+        }
+
+        .btn:hover {
+            transform: translateY(-2px);
+        }
+
+        .img-container {
+            width: 100%;
+            margin: 2rem 0;
+            border-radius: 8px;
+            overflow: hidden;
+            border: 2px solid #52a84c;
+        }
+
+        .img-container img {
+            width: 100%;
+            height: auto;
+            display: block;
+        }
+
+        @media (max-width: 768px) {
+            header h1 {
+                font-size: 2rem;
+            }
+
+            main {
+                padding: 1.5rem 1rem;
+            }
+
+            .stat-grid {
+                grid-template-columns: 1fr;
+            }
+
+            table th, table td {
+                padding: 0.8rem;
+                font-size: 0.95rem;
+            }
+
+            section h2 {
+                font-size: 1.5rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div id="navbar-container"></div>
+
+    <main>
+        <header>
+            <h1>📊 The Data</h1>
+            <p>Source: <a href="https://www.dcceew.gov.au/environment/protection/waste/publications/national-waste-resource-recovery-reporting/resource-recovery-waste-material-analysis-2024">Australian Gov DCCEEW</a><br>And an Online Survey</p>
+        </header>
+
+        <section>
+            <h2>Australian Recycling Statistics</h2>
+            
+            <div class="stat-grid">
+                <div class="stat-box">
+                    <div class="number">63%</div>
+                    <div class="label">2022-23 National resource recovery rate (63% recycling)</div>
+                </div>
+                <div class="stat-box">
+                    <div class="number">Only 12%</div>
+                    <div class="label">2022-23 Recovery Rate for plastic, with the highest being metal at 90%</div>
+                </div>
+                <div class="stat-box">
+                    <div class="number">61%</div>
+                    <div class="label">Glass Recycling Rate, despite glass being very easy to recycle and production increasing from 2016 to 2022 the recycling rate harldy increased</div>
+                </div>
+            </div>
+
+            <h3>The Problem</h3>
+            <p>Every year, waste generation continues to increase. With a growing population and increasing rate of consumption and production, the amount of waste we produce is unsustainable, and the pollution only gets worse each year. Despite having many systems in place Australia's recycling rate is lower than that of  most comparably developed countries our recycling is good but it is not good enough and will be very unsustainable.<br><br><strong>Without proper use of the many recycling systems in place, much of this waste ends up in landfills where it can take hundreds of years to decompose.</strong></p>
+
+            <div class="img-container">
+                <img src="recycling-map.png" alt="Global waste statistics">
+                <a href="https://worldpopulationreview.com/country-rankings/recycling-rates-by-country">Source: World Population Review</a>
+            </div>
+
+            <div class="info-box">
+                <h4>Key Insight</h4>
+                <p>Recycling one ton (900kg) of paper would: Save enough energy to power the average American home for six months. Save 7,000 gallons of water (about 26,500 litres). Save 3.3 cubic yards of landfill space (about 2.5 cubic metres). Reduce greenhouse gas emissions by one metric ton of carbon equivalent (MTCE) (about 1 tonne CO₂-e).</p>
+                <a href="https://archive.epa.gov/wastes/conserve/materials/paper/web/html/index-2.html">Source: U.S. Environmental Protection Agency</a>
+            </div>
+
+            <h3>Survey Statistics and Infographic</h3>
+            <p>This survey was conducted and the data was collected from 11 people aged 10-16 (mostly from Australia and the US).</p>
+            <div class="img-container">
+                <img src="infographic.png" style="width: 640px; transform: translateX(25%);" alt="Infographic 9/10 Kids say they never leave rubbish behind">
+            </div>
+        </section>
+
+        <section>
+            <p><a href="index.html" class="btn">← Back to Home</a></p>
+        </section>
+    </main>
+
+    <div id="footer-container"></div>
+
+    <script>
+        fetch('navbar.html')
+            .then(response => response.text())
+            .then(data => {
+                document.getElementById('navbar-container').innerHTML = data;
+                document.querySelector('nav a[href="the-data.html"]').classList.add('active');
+            });
+
+        fetch('footer.html')
+            .then(response => response.text())
+            .then(data => {
+                document.getElementById('footer-container').innerHTML = data;
+            });
+    </script>
+</body>
+</html>

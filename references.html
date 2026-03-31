@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>References - Recycling Education</title>
+    <link href="https://fonts.googleapis.com/css2?family=Quicksand:wght@400;600;700&display=swap" rel="stylesheet">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Quicksand', sans-serif;
+            background: linear-gradient(135deg, #f8fffe 0%, #f0f9f7 100%);
+            color: #333;
+            line-height: 1.7;
+            padding-top: 60px;
+        }
+
+        main {
+            max-width: 1000px;
+            margin: 0 auto;
+            padding: 3rem 2rem;
+        }
+
+        header {
+            text-align: center;
+            margin-bottom: 3rem;
+        }
+
+        header h1 {
+            font-size: 3rem;
+            margin-bottom: 0.5rem;
+            color: #52a84c;
+            font-weight: 700;
+        }
+
+        section {
+            margin-bottom: 3rem;
+        }
+
+        section h2 {
+            font-size: 2rem;
+            margin-bottom: 1.5rem;
+            margin-top: 2rem;
+            color: #52a84c;
+            font-weight: 700;
+            position: relative;
+            padding-bottom: 1rem;
+        }
+
+        section h2:after {
+            content: '';
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            width: 60px;
+            height: 3px;
+            background: #52a84c;
+            border-radius: 1px;
+        }
+
+        ul {
+            margin-left: 2rem;
+            margin-bottom: 1rem;
+        }
+
+        li {
+            margin-bottom: 0.8rem;
+            color: #444;
+            font-size: 1.05rem;
+        }
+
+        .btn {
+            display: inline-block;
+            padding: 1rem 2.5rem;
+            background: linear-gradient(135deg, #52a84c 0%, #6bc760 100%);
+            color: white;
+            text-decoration: none;
+            border: none;
+            cursor: pointer;
+            transition: all 0.2s ease;
+            font-size: 1.05rem;
+            font-family: 'Quicksand', sans-serif;
+            font-weight: 600;
+            border-radius: 8px;
+        }
+
+        .btn:hover {
+            transform: translateY(-2px);
+        }
+
+        @media (max-width: 768px) {
+            header h1 {
+                font-size: 2rem;
+            }
+
+            main {
+                padding: 1.5rem 1rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div id="navbar-container"></div>
+
+    <main>
+        <header>
+            <h1>References</h1>
+        </header>
+
+        <section>
+            <h2>Sources</h2>
+            <ul>
+<li>Canva (2026) <i>[Infographic and Game Assets]</i>. Created using Canva. Available at: https://www.canva.com</li>
+
+<li>City of Sydney (n.d.) <i>Order free bin stickers and posters</i>. [online] Available at: https://www.cityofsydney.nsw.gov.au/waste-recycling-services/order-free-bin-stickers-and-posters</li>
+
+<li>Department of Climate Change, Energy, the Environment and Water (2024) <i>Resource recovery and waste materials analysis - DCCEEW</i>. [online] Available at: 
+https://www.dcceew.gov.au/environment/protection/waste/publications/national-waste-resource-recovery-reporting/resource-recovery-waste-material-analysis-2024</li>
+
+<li>Hunter's Hill Council (2025) <i>Correct bin use</i>. [online] Available at: https://www.huntershill.nsw.gov.au/Waste/Correct-bin-use</li>
+
+<li>Recycle Michigan (2023) <i>Why Recycle?</i> [online] Available at: https://recyclemichigan.org/why-recycle-2/</li>
+
+<li>Scratch (2026) <i>[Games]</i>. Created using Scratch. Available at: https://scratch.mit.edu</li>
+
+<li>Solar Schools (2025) <i>Reduce, Reuse, Recycle - Knowledge Bank - Solar Schools</i>. [online] Available at: https://solarschools.net/knowledge-bank/sustainability/reduce-reuse-recycle</li>
+
+<li>US EPA, OSWER, Office of Resource Conservation and Recovery (2012) <i>Basic Information Details | Paper Recycling | US EPA</i>. [online] Available at: https://archive.epa.gov/wastes/conserve/materials/paper/web/html/index-2.html</li>
+
+<li>World Population Review (2024) <i>Recycling Rates by Country 2022</i>. [online] Available at: https://worldpopulationreview.com/country-rankings/recycling-rates-by-country</li>
+
+
+            </ul>
+        </section>
+
+        <section>
+            <p><a href="index.html" class="btn">← Back to Home</a></p>
+        </section>
+    </main>
+
+    <div id="footer-container"></div>
+
+    <script>
+        fetch('navbar.html')
+            .then(response => response.text())
+            .then(data => {
+                document.getElementById('navbar-container').innerHTML = data;
+                document.querySelector('nav a[href="references.html"]').classList.add('active');
+            });
+
+        fetch('footer.html')
+            .then(response => response.text())
+            .then(data => {
+                document.getElementById('footer-container').innerHTML = data;
+            });
+    </script>
+</body>
+</html>

@@ -1,0 +1,270 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>How to Recycle - Recycling Education</title>
+    <link href="https://fonts.googleapis.com/css2?family=Quicksand:wght@400;600;700&display=swap" rel="stylesheet">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Quicksand', sans-serif;
+            background: white;
+            color: #333;
+            line-height: 1.7;
+            padding-top: 60px;
+        }
+
+        main {
+            max-width: 1000px;
+            margin: 0 auto;
+            padding: 3rem 2rem;
+        }
+
+        header {
+            text-align: center;
+            margin-bottom: 3rem;
+        }
+
+        header h1 {
+            font-size: 3rem;
+            margin-bottom: 0.5rem;
+            color: #52a84c;
+            font-weight: 700;
+        }
+
+        header p {
+            font-size: 1.1rem;
+            color: #666;
+        }
+
+        section {
+            margin-bottom: 3rem;
+        }
+
+        section h2 {
+            font-size: 2rem;
+            margin-bottom: 1.5rem;
+            margin-top: 2rem;
+            color: #52a84c;
+            font-weight: 700;
+            position: relative;
+            padding-bottom: 1rem;
+        }
+
+        section h2:after {
+            content: '';
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            width: 60px;
+            height: 3px;
+            background: #52a84c;
+            border-radius: 1px;
+        }
+
+        section h3 {
+            font-size: 1.4rem;
+            margin-top: 1.5rem;
+            margin-bottom: 0.8rem;
+            color: #2d5016;
+            font-weight: 600;
+        }
+
+        section p {
+            margin-bottom: 1rem;
+            color: #444;
+            font-size: 1.05rem;
+        }
+
+        ul, ol {
+            margin-left: 2rem;
+            margin-bottom: 1rem;
+        }
+
+        li {
+            margin-bottom: 0.8rem;
+            color: #444;
+            font-size: 1.05rem;
+        }
+
+        .info-box {
+            background: white;
+            border-left: 4px solid #52a84c;
+            border: 2px solid #e0e8e0;
+            border-left: 4px solid #52a84c;
+            padding: 1.5rem;
+            margin: 2rem 0;
+            border-radius: 8px;
+        }
+
+        .info-box h4 {
+            margin-bottom: 0.8rem;
+            color: #52a84c;
+            font-size: 1.2rem;
+            font-weight: 700;
+        }
+
+        .game-section {
+            background: white;
+            border: 2px solid #52a84c;
+            padding: 2.5rem;
+            text-align: center;
+            margin: 2.5rem 0;
+            border-radius: 8px;
+        }
+
+        .game-section h3 {
+            margin-top: 0;
+            color: #52a84c;
+            font-size: 1.6rem;
+        }
+
+        .game-iframe {
+            width: 100%;
+            max-width: 800px;
+            height: 600px;
+            border: none;
+            margin: 1.5rem auto;
+            display: block;
+            aspect-ratio: 4 / 3;
+            border-radius: 8px;
+        }
+
+        .btn {
+            display: inline-block;
+            padding: 1rem 2.5rem;
+            background: linear-gradient(135deg, #52a84c 0%, #6bc760 100%);
+            color: white;
+            text-decoration: none;
+            border: none;
+            cursor: pointer;
+            transition: all 0.2s ease;
+            font-size: 1.05rem;
+            font-family: 'Quicksand', sans-serif;
+            font-weight: 600;
+            border-radius: 8px;
+        }
+
+        .btn:hover {
+            transform: translateY(-2px);
+        }
+
+        .img-container {
+            width: 100%;
+            margin: 2rem 0;
+            border-radius: 8px;
+            overflow: hidden;
+            border: 2px solid #52a84c;
+        }
+
+        .img-container img {
+            width: 100%;
+            height: auto;
+            display: block;
+        }
+
+        @media (max-width: 768px) {
+            header h1 {
+                font-size: 2rem;
+            }
+
+            main {
+                padding: 1.5rem 1rem;
+            }
+
+            .game-iframe {
+                height: 400px;
+            }
+
+            section h2 {
+                font-size: 1.5rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div id="navbar-container"></div>
+
+    <main>
+        <header>
+            <h1>♻️ How to Recycle</h1>
+        </header>
+
+        <section>
+            <h2>Information</h2>
+            
+            <h3>The Basics</h3>
+            <p>Recycling starts with knowing what can and cannot be recycled. Different materials require different processing methods, mixing non-recyclable items with recyclable ones can ruin entire batches of recycled material so it is important to know what can be recycled and how to recycle correctly.
+                <br><br><strong>Most homes schools or offices will have 3 bins, a Yellow for recyclable material, a Red for landfill, and a Green for organic waste.</strong><br><br>Sometimes especially in schools there will be a blue bin for paper recycling, and certain council areas are introducing separate food recycling programs.
+            </p>
+
+            <div class="img-container">
+                <img src="https://www.huntershill.nsw.gov.au/files/assets/public/v/1/waste/waste-and-recycling-guide.jpg?w=1278.6&h=655" alt="Recycling basics">
+                <a href="https://www.huntershill.nsw.gov.au/Waste/Correct-bin-use"> Source: Hunters Hill Council</a>
+            </div>
+
+            <h3>What Can Be Recycled</h3>
+            <ul>
+                <li><strong>Paper and Cardboard:</strong> Newspapers, magazines, cardboard boxes, and office paper</li>
+                <li><strong>Glass:</strong> Glass bottles and jars (remove lids and labels)</li>
+                <li><strong>Plastics:</strong> Bottles and containers marked with recycling symbols #1 and #2</li>
+                <li><strong>Metals:</strong> Aluminium cans and steel tins</li>
+                <li><strong>Organics:</strong> Food waste and garden materials (where composting programs exist)</li>
+            </ul>
+
+            <h3>What Should NOT Be Recycled</h3>
+            <ul>
+                <li>Plastic bags (they break sorting equipment)</li>
+                <li>Contaminated paper or cardboard/Dirty food containers (such as a greasy pizza box)</li>
+                <li>Ceramics and pottery</li>
+                <li>Broken glass and non Food-grade glass</li>
+                <li>Electronics and batteries</li>
+                <li>Polystyrene foam</li>
+            </ul>
+
+            <h3>Steps to Recycle Correctly</h3>
+            <ol>
+                <li>Check if the item is recyclable</li>
+                <li>Rinse the item to remove food and dirt</li>
+                <li>Remove any non-recyclable parts (lids, labels, etc.)</li>
+                <li>Place it in the correct recycling bin at your home (school or anywhere with recycling bins, recycle where possible)</li>
+                <li>Ensure the bin doesn't overflow and materials are not compressed</li>
+                <li>Being sustainabile isn't just about recycling its about have a controlled and non-damaging impact on the earth: <strong>Reduce, Reuse, Recycle</strong></li>
+            </ol>
+        </section>
+
+        <section class="game-section">
+            <h3>Test Your Knowledge: The Bin Sorting Game</h3>
+            <p>Can you sort the rubbish into the correct bins?</p>
+            <iframe class="game-iframe" src="bin-game.html" title="Bin Sorting Game"></iframe>
+        </section>
+
+        <section>
+            <p><a href="index.html" class="btn">← Back to Home</a></p>
+        </section>
+    </main>
+
+    <div id="footer-container"></div>
+
+    <script>
+        fetch('navbar.html')
+            .then(response => response.text())
+            .then(data => {
+                document.getElementById('navbar-container').innerHTML = data;
+                document.querySelector('nav a[href="how-to-recycle.html"]').classList.add('active');
+            });
+
+        fetch('footer.html')
+            .then(response => response.text())
+            .then(data => {
+                document.getElementById('footer-container').innerHTML = data;
+            });
+    </script>
+</body>
+</html>

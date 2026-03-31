@@ -1,0 +1,272 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Why Recycle - Recycling Education</title>
+    <link href="https://fonts.googleapis.com/css2?family=Quicksand:wght@400;600;700&display=swap" rel="stylesheet">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Quicksand', sans-serif;
+            background: white;
+            color: #333;
+            line-height: 1.7;
+            padding-top: 60px;
+        }
+
+        main {
+            max-width: 1000px;
+            margin: 0 auto;
+            padding: 3rem 2rem;
+        }
+
+        header {
+            text-align: center;
+            margin-bottom: 3rem;
+        }
+
+        header h1 {
+            font-size: 3rem;
+            margin-bottom: 0.5rem;
+            color: #52a84c;
+            font-weight: 700;
+        }
+
+        header p {
+            font-size: 1.1rem;
+            color: #666;
+        }
+
+        section {
+            margin-bottom: 3rem;
+        }
+
+        section h2 {
+            font-size: 2rem;
+            margin-bottom: 1.5rem;
+            margin-top: 2rem;
+            color: #52a84c;
+            font-weight: 700;
+            position: relative;
+            padding-bottom: 1rem;
+        }
+
+        section h2:after {
+            content: '';
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            width: 60px;
+            height: 3px;
+            background: #52a84c;
+            border-radius: 1px;
+        }
+
+        section h3 {
+            font-size: 1.4rem;
+            margin-top: 1.5rem;
+            margin-bottom: 0.8rem;
+            color: #2d5016;
+            font-weight: 600;
+        }
+
+        section p {
+            margin-bottom: 1rem;
+            color: #444;
+            font-size: 1.05rem;
+        }
+
+        .impact-box {
+            background: white;
+            border-left: 4px solid #52a84c;
+            border: 2px solid #e0e8e0;
+            border-left: 4px solid #52a84c;
+            padding: 1.5rem;
+            margin: 2rem 0;
+            border-radius: 8px;
+        }
+
+        .impact-box h4 {
+            margin-bottom: 0.8rem;
+            color: #52a84c;
+            font-size: 1.2rem;
+            font-weight: 700;
+        }
+
+        ul {
+            margin-left: 2rem;
+            margin-bottom: 1rem;
+        }
+
+        li {
+            margin-bottom: 0.8rem;
+            color: #444;
+            font-size: 1.05rem;
+        }
+
+        .game-section {
+            background: white;
+            border: 2px solid #52a84c;
+            padding: 2.5rem;
+            text-align: center;
+            margin: 2.5rem 0;
+            border-radius: 8px;
+        }
+
+        .game-section h3 {
+            margin-top: 0;
+            color: #52a84c;
+            font-size: 1.6rem;
+        }
+
+        .game-iframe {
+            width: 100%;
+            max-width: 800px;
+            height: 600px;
+            border: none;
+            margin: 1.5rem auto;
+            display: block;
+            aspect-ratio: 4 / 3;
+            border-radius: 8px;
+        }
+
+        .btn {
+            display: inline-block;
+            padding: 1rem 2.5rem;
+            background: linear-gradient(135deg, #52a84c 0%, #6bc760 100%);
+            color: white;
+            text-decoration: none;
+            border: none;
+            cursor: pointer;
+            transition: all 0.2s ease;
+            font-size: 1.05rem;
+            font-family: 'Quicksand', sans-serif;
+            font-weight: 600;
+            border-radius: 8px;
+        }
+
+        .btn:hover {
+            transform: translateY(-2px);
+        }
+
+        .img-container {
+            width: 100%;
+            margin: 2rem 0;
+            border-radius: 8px;
+            overflow: hidden;
+            border: 2px solid #52a84c;
+        }
+
+        .img-container img {
+            width: 100%;
+            height: auto;
+            display: block;
+        }
+
+        @media (max-width: 768px) {
+            header h1 {
+                font-size: 2rem;
+            }
+
+            main {
+                padding: 1.5rem 1rem;
+            }
+
+            .game-iframe {
+                height: 400px;
+            }
+
+            section h2 {
+                font-size: 1.5rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div id="navbar-container"></div>
+
+    <main>
+        <header>
+            <h1>🌱 Why You Should Recycle</h1>
+            <p>Understanding the impact and importance of recycling</p>
+        </header>
+
+        <section>
+            <h2>Information and Impact</h2>
+            
+            <h3>Environmental Impact</h3>
+            <p>Recycling has a direct positive impact on our environment. When we recycle, we reduce the amount of waste sent to landfills, conserve natural resources, and reduce pollution from manufacturing new products from raw materials.</p>
+
+            <div class="impact-box">
+                <h4>Why Recycling Matters</h4>
+                <ul>
+                    <li><strong>Saves natural resources</strong></li>
+                    <li><strong>Reduces energy use</strong></li>
+                    <li><strong>Decreases pollution</strong></li>
+                    <li><strong>Protects ecosystems</strong></li>
+                    <li><strong>Prevents landfill overflows</strong></li>
+                </ul>
+            </div>
+
+            <div class="img-container">
+                <img src="https://i0.wp.com/dev.recyclemichigan.org/wp-content/uploads/2023/03/MoreBenefits-1024x649.png?resize=1024%2C649&ssl=1" alt="Environmental benefits">
+                <a href="https://recyclemichigan.org/why-recycle-2/">Source: Recycle, Michigan</a>
+            </div>
+
+            <h3>Economic Benefits</h3>
+            <p>Recycling isn't just good for the environment it's also economically beneficial. The recycling industry creates jobs, reduces waste management costs generates revenue from recovered materials rather than having materials be unused rotting away.</p>
+
+            <div class="img-container">
+                <img src="https://solarschools.net/build/img/learn/sustainability/reduce-reuse-recycle//3-rs-diagram_400_resize_q95.jpg" alt="Reduce Reuse Recycle">
+                <a href="https://solarschools.net/knowledge-bank/sustainability/reduce-reuse-recycle">Source: Solar Schools</a>
+            </div>
+
+            <div class="impact-box">
+                <h4>How You Can Make a Difference</h4>
+                <ul>
+                    <li>Recycle correctly at school and home</li>
+                    <li>Encourage others to recycle</li>
+                    <li>Reduce and reuse before recycling</li>
+                    <li>Support schools and communities that have recycling programs</li>
+                    <li>Learn about local recycling initiatives</li>
+                </ul>
+            </div>
+
+            <h3>The Bigger Picture</h3>
+            <p>Climate change and environmental degradation are serious challenges. While recycling alone won't solve these problems, it is an important part of the solution. By making conscious choices about what we recycle and how we dispose of waste, we contribute to a more sustainable future for generations to come.</p>
+        </section>
+
+        <section class="game-section">
+            <h3>Test Your Knowledge: Impact of Recycling Game - True or False</h3>
+            <iframe class="game-iframe" src="impact-of-recyling-game.html" title="Happy Sad Game"></iframe>
+        </section>
+
+        <section>
+            <p><a href="index.html" class="btn">← Back to Home</a></p>
+        </section>
+    </main>
+
+    <div id="footer-container"></div>
+
+    <script>
+        fetch('navbar.html')
+            .then(response => response.text())
+            .then(data => {
+                document.getElementById('navbar-container').innerHTML = data;
+                document.querySelector('nav a[href="why-recycle.html"]').classList.add('active');
+            });
+
+        fetch('footer.html')
+            .then(response => response.text())
+            .then(data => {
+                document.getElementById('footer-container').innerHTML = data;
+            });
+    </script>
+</body>
+</html>
